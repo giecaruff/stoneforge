@@ -1,6 +1,6 @@
 [project]
 name = "stoneforge"
-version = "0.2.2"
+version = "0.2.2-dev"
 authors = [
     {name = "GIECAR - UFF"},
     {name = "Wagner M. Lupinacci"},
@@ -23,10 +23,8 @@ dependencies = [
     "requests>=2.34.2",
     "scipy>=1.14.1",
     "scikit-learn>=1.6.1",
-    "matplotlib>=3.10.0",
     "pandas>=2.2.2",
     "hypothesis>=6.148.6",
-    "dlispy-uff @ git+https://github.com/giecaruff/dlispy.git"
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
